@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222222;
+  margin: 20px;
+}
+
+/* juntar as bordas da tabela principal */
+table {
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+/* cabeçalho da tabela com cor de fundo de segurança e imagem */
+thead th {
+  background-color: #1b365d; 
+  background-image: url('img/textura-esportiva.jpg');
+  background-size: cover;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+/* deixa as linhas pares com um cinza bem claro pra facilitar a leitura */
+tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+/* destaca a linha quando passa o mouse por cima */
+tbody tr:hover {
+  background-color: #e2e8f0;
+}
+
+/* ajuste simples para a tabela encadeada (dentro da célula do tênis) não ficar gigante */
+td table th {
+  background-color: #e2e8f0;
+  color: #222222;
+  text-transform: none;
+  font-size: 14px;
+}
+
+td table td {
+  font-size: 14px;
+}

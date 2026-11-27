@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Produtos para Loja de Artigos Esportivos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Catálogo</h1>
+    <p>Confira nossas categorias, materiais e a tabela completa de itens disponíveis na loja.</p>
+
+    <h2>Categorias e mais vendidos</h2>
+    <ul>
+      <li><strong>Esportes com bola</strong>
+        <ol>
+          <li>Bola de futebol de campo</li>
+          <li>Bola de vôlei</li>
+          <li>Bola de basquete</li>
+        </ol>
+      </li>
+      <li><strong>Vestuário e calçados</strong>
+        <ol>
+          <li>Tênis de caminhada e corrida</li>
+          <li>Camiseta esportiva básica</li>
+          <li>Meião de futebol</li>
+        </ol>
+      </li>
+      <li><strong>Academia e acessórios</strong>
+        <ol>
+          <li>Par de halteres</li>
+          <li>Colchonete para exercícios</li>
+          <li>Garrafa térmica</li>
+        </ol>
+      </li>
+    </ul>
+
+    <h3>Guia rápido de materiais</h3>
+    <!-- lista de definição pra explicar os tecidos e materiais básicos pros clientes -->
+    <dl>
+      <dt>Poliéster respirável (Dry)</dt>
+      <dd>Tecido leve usado em camisetas e shorts que seca rápido e não fica pesado com o suor.</dd>
+
+      <dt>Espuma EVA</dt>
+      <dd>Material macio usado tanto nos colchonetes de academia quanto na sola dos tênis para dar conforto.</dd>
+
+      <dt>Couro sintético (PU)</dt>
+      <dd>Revestimento resistente usado nas bolas de futebol, vôlei e basquete para aguentar o impacto.</dd>
+    </dl>
+
+    <h2>Tabela de produtos e preços</h2>
+
+   <!-- agora a tabela tem 6 colunas: Categoria, Foto, Produto, Detalhes, Preço e Estoque -->
+    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+      <thead>
+        <tr>
+          <th width="13%">Categoria</th>
+          <th width="10%">Foto</th>
+          <th width="18%">Produto</th>
+          <th width="33%">Detalhes e Medidas</th>
+          <th width="13%">Preço</th>
+          <th width="13%">Estoque</th>
+        </tr>
+      </thead>
+      
+      <tbody>
+        
+        <!-- CATEGORIA 1: BOLAS -->
+        <tr>
+          <td rowspan="3" align="center" valign="middle"><strong>Bolas</strong></td>
+          <td align="center" valign="middle">
+            <img src="img/boladefutebol.jpg" alt="Bola de Futebol" width="75">
+          </td>
+          <td valign="middle">Bola de Futebol</td>
+          <td>Tamanho oficial, costura reforçada para gramado natural ou sintético.</td>
+          <td align="right" valign="middle">R$ 89,90</td>
+          <td align="center" valign="middle">Disponível</td>
+        </tr>
+        <tr>
+          <!--  omo a primeira coluna foi mesclada pelo rowspan, esta linha começa direto na Foto -->
+          <td align="center" valign="middle">
+            <img src="img/boladevoleii.png" alt="Bola de vôlei" width="75">
+          </td>
+          <td valign="middle">Bola de Vôlei</td>
+          <td>Material macio ao toque, ideal para quadra ou praia.</td>
+          <td align="right" valign="middle">R$ 75,00</td>
+          <td align="center" valign="middle">Disponível</td>
+        </tr>
+        <tr>
+          <td align="center" valign="middle">
+            <img src="img/boladebasquete.png" alt="Bola de Basquete" width="75">
+          </td>
+          <td valign="middle">Bola de Basquete</td>
+          <td>Borracha texturizada para melhor aderência nas mãos, uso externo e interno.</td>
+          <td align="right" valign="middle">R$ 95,00</td>
+          <td align="center" valign="middle">Últimas unidades</td>
+        </tr>
+
+        <!-- CATEGORIA 2: VESTUÁRIO E TÊNIS -->
+        <tr>
+          <td rowspan="3" align="center" valign="middle"><strong>Vestuário e Tênis</strong></td>
+          <td align="center" valign="middle">
+            <img src="img/tenisesportivoo.jpg" alt="Tênis Esportivo Básico" width="75">
+          </td>
+          <td valign="middle">Tênis Esportivo Básico</td>
+          <td>
+            <table width="100%" border="1" cellpadding="5" cellspacing="0">
+              <tr>
+                <th width="35%">Numeração</th>
+                <td>Do 36 ao 43</td>
+              </tr>
+              <tr>
+                <th>Cores</th>
+                <td>Preto, Azul Marinho e Cinza</td>
+              </tr>
+              <tr>
+                <th>Indicação</th>
+                <td>Caminhada, academia e corrida leve</td>
+              </tr>
+            </table>
+          </td>
+          <td align="right" valign="middle">R$ 179,90</td>
+          <td align="center" valign="middle">Disponível</td>
+        </tr>
+        <tr>
+          <td align="center" valign="middle">
+            <img src="img/camiseta.jpg" alt="Camiseta Esportiva" width="75">
+          </td>
+          <td valign="middle">Camiseta Esportiva</td>
+          <td>100% Poliéster leve, tamanhos P, M, G e GG.</td>
+          <td align="right" valign="middle">R$ 49,90</td>
+          <td align="center" valign="middle">Disponível</td>
+        </tr>
+        <tr>
+          <td align="center" valign="middle">
+            <img src="img/meiao.png" alt="Kit 2 Pares de Meião" width="75">
+          </td>
+          <td valign="middle">Kit 2 Pares de Meião</td>
+          <td>Cano alto com elástico no tornozelo, tamanho único adulto.</td>
+          <td align="right" valign="middle">R$ 34,90</td>
+          <td align="center" valign="middle">Esgotado</td>
+        </tr>
+
+        <!-- CATEGORIA 3: ACADEMIA E UTENSÍLIOS -->
+        <tr>
+          <td rowspan="3" align="center" valign="middle"><strong>Academia e Utensílios</strong></td>
+          <td align="center" valign="middle">
+            <img src="img/halteres.jpg" alt="Par de Halteres" width="75">
+          </td>
+          <td valign="middle">Par de Halteres (Pesos)</td>
+          <td>Ferro revestido em PVC colorido para não escorregar (opções de 2kg, 3kg e 5kg).</td>
+          <td align="right" valign="middle">R$ 69,90</td>
+          <td align="center" valign="middle">Disponível</td>
+        </tr>
+        <tr>
+          <td align="center" valign="middle">
+            <img src="img/colchonete.jpg" alt="Colchonete de Ginástica" width="75">
+          </td>
+          <td valign="middle">Colchonete de Ginástica</td>
+          <td>Espuma densa dobrável com capa impermeável fácil de limpar (90cm x 45cm).</td>
+          <td align="right" valign="middle">R$ 55,00</td>
+          <td align="center" valign="middle">Disponível</td>
+        </tr>
+        <tr>
+          <td align="center" valign="middle">
+            <img src="img/garrafa.jpg" alt="Garrafa Squeeze 750ml" width="75">
+          </td>
+          <td valign="middle">Garrafa Squeeze 750ml</td>
+          <td>Plástico livre de BPA com tampa antivazamento e alça para transporte.</td>
+          <td align="right" valign="middle">R$ 29,90</td>
+          <td align="center" valign="middle">Disponível</td>
+        </tr>
+
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="6" align="center" bgcolor="#e2e8f0">
+            <em>Preços válidos para compras na loja física ou encomenda. Garantia de 90 dias.</em>
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+
+      <!-- rodapé da tabela juntando as 5 colunas com colspan="5" -->
+      <tfoot>
+        <tr>
+          <td colspan="5" align="center" bgcolor="#e2e8f0">
+            <em>Preços válidos para compras na loja física ou encomenda. Garantia de 90 dias.</em>
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+
+</body>
+</html>
