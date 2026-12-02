@@ -1,0 +1,58 @@
+/* Estilo básico da página */
+
+body {
+    margin: 20px;
+    background-color: #f4f7fb;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+}
+
+h2 {
+    color: #1e3a8a;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+/* Tabelas */
+table {
+    width: 95%;
+    margin: 10px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid #94a3b8;
+}
+
+th {
+    background-color: #1e293b;
+    color: white;
+}
+
+/* Formulário */
+.campo-form {
+    margin-bottom: 12px;
+}
+
+input,
+select,
+textarea {
+    padding: 7px;
+}
+
+button {
+    padding: 8px;
+}
+
+footer {
+    text-align: center;
+}
